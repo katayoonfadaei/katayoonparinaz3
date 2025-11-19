@@ -1,0 +1,14 @@
+D:\katayoon\oop c#\interface1\interface1\bin\Debug\net8.0\interface1.exe
+D:\katayoon\oop c#\interface1\interface1\bin\Debug\net8.0\interface1.deps.json
+D:\katayoon\oop c#\interface1\interface1\bin\Debug\net8.0\interface1.runtimeconfig.json
+D:\katayoon\oop c#\interface1\interface1\bin\Debug\net8.0\interface1.dll
+D:\katayoon\oop c#\interface1\interface1\bin\Debug\net8.0\interface1.pdb
+D:\katayoon\oop c#\interface1\interface1\obj\Debug\net8.0\interface1.GeneratedMSBuildEditorConfig.editorconfig
+D:\katayoon\oop c#\interface1\interface1\obj\Debug\net8.0\interface1.AssemblyInfoInputs.cache
+D:\katayoon\oop c#\interface1\interface1\obj\Debug\net8.0\interface1.AssemblyInfo.cs
+D:\katayoon\oop c#\interface1\interface1\obj\Debug\net8.0\interface1.csproj.CoreCompileInputs.cache
+D:\katayoon\oop c#\interface1\interface1\obj\Debug\net8.0\interface1.dll
+D:\katayoon\oop c#\interface1\interface1\obj\Debug\net8.0\refint\interface1.dll
+D:\katayoon\oop c#\interface1\interface1\obj\Debug\net8.0\interface1.pdb
+D:\katayoon\oop c#\interface1\interface1\obj\Debug\net8.0\interface1.genruntimeconfig.cache
+D:\katayoon\oop c#\interface1\interface1\obj\Debug\net8.0\ref\interface1.dll
